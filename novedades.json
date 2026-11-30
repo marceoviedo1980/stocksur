@@ -1,5 +1,33 @@
 [
   {
+    "fecha": "2026-11-30",
+    "tipo": "sinstock",
+    "codigo": "NC-A1106",
+    "nombre": "Complejo B (B1 + B6 + B12) Según concentración estándar Comprimido o Capsula",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tipo": "sinstock",
+    "codigo": "A1109-SUS",
+    "nombre": "Multivitaminas Según concentración estándar Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tipo": "sinstock",
+    "codigo": "P0109-SUS",
+    "nombre": "Metronidazol 500 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tipo": "sinstock",
+    "codigo": "DAC093-SUS",
+    "nombre": "Tapón heparinizado Pieza",
+    "programa": "sus"
+  },
+  {
     "fecha": "2026-11-26",
     "tipo": "sinstock",
     "codigo": "R0311-SUS",

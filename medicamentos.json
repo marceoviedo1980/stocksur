@@ -702,16 +702,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "NC-A1106",
-    "medicamento": "Complejo B (B1 + B6 + B12)",
-    "forma": "Comprimido o Capsula",
-    "concentracion": "Según concentración estándar",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "V0802-SUS",
     "medicamento": "Contraste iodado",
     "forma": "Inyectable",
@@ -1435,16 +1425,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "P0109-SUS",
-    "medicamento": "Metronidazol",
-    "forma": "Comprimido",
-    "concentracion": "500 mg",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "P0107-SUS",
     "medicamento": "Metronidazol",
     "forma": "Inyectable",
@@ -1484,16 +1464,6 @@
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false,
     "controlado": "estupefaciente"
-  },
-  {
-    "programa": "sus",
-    "codigo": "A1109-SUS",
-    "medicamento": "Multivitaminas",
-    "forma": "Comprimido",
-    "concentracion": "Según concentración estándar",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
   },
   {
     "programa": "sus",
@@ -1992,16 +1962,6 @@
     "medicamento": "Sutura poliglactina 910 (N°1)",
     "forma": "Sobre estéril",
     "concentracion": "N°1 c/aguja",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
-    "codigo": "DAC093-SUS",
-    "medicamento": "Tapón heparinizado",
-    "forma": "Pieza",
-    "concentracion": "Pieza",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
