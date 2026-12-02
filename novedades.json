@@ -1,5 +1,19 @@
 [
   {
+    "fecha": "2026-12-02",
+    "tipo": "sinstock",
+    "codigo": "B0206-SUS",
+    "nombre": "Ácido Tranexámico 500 mg Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-02",
+    "tipo": "sinstock",
+    "codigo": "DSD040-PR",
+    "nombre": "Sonda nasogástrica N° 14 Sobre estéril",
+    "programa": "sus"
+  },
+  {
     "fecha": "2026-11-30",
     "tipo": "sinstock",
     "codigo": "NC-A1106",

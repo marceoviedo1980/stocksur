@@ -61,16 +61,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "B0206-SUS",
-    "medicamento": "Ácido Tranexámico",
-    "forma": "Inyectable",
-    "concentracion": "500 mg",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "M0504-LCC-SUS",
     "medicamento": "Ácido Zoledrónico",
     "forma": "Inyectable",
@@ -1802,16 +1792,6 @@
     "medicamento": "Sonda Foley N° 16",
     "forma": "Sobre estéril",
     "concentracion": "2 vías N° 16 c/pico luer",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
-    "codigo": "DSD040-PR",
-    "medicamento": "Sonda nasogástrica N° 14",
-    "forma": "Sobre estéril",
-    "concentracion": "N° 14",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
