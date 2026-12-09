@@ -2,6 +2,13 @@
   {
     "fecha": "2026-12-09",
     "tipo": "sinstock",
+    "codigo": "DSC054-SUS",
+    "nombre": "Sutura poliglactina 910 (N°1) N°1 c/aguja Sobre estéril",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-09",
+    "tipo": "sinstock",
     "codigo": "B0504-SUS",
     "nombre": "Bicarbonato de sodio 8% Inyectable",
     "programa": "sus"
