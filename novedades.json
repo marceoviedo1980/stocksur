@@ -1,5 +1,19 @@
 [
   {
+    "fecha": "2026-12-09",
+    "tipo": "sinstock",
+    "codigo": "B0504-SUS",
+    "nombre": "Bicarbonato de sodio 8% Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-09",
+    "tipo": "sinstock",
+    "codigo": "C0807-SUS",
+    "nombre": "Amlodipina 10 mg Comprimido",
+    "programa": "sus"
+  },
+  {
     "fecha": "2026-12-02",
     "tipo": "sinstock",
     "codigo": "B0206-SUS",
