@@ -1507,16 +1507,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "NC-G0209",
-    "medicamento": "Oxitocina",
-    "forma": "Inyectable",
-    "concentracion": "5 UI/ml o 10 UI/ml",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "N0210-SUS",
     "medicamento": "Paracetamol (Acetaminofeno)",
     "forma": "Gotas",

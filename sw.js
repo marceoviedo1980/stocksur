@@ -1,4 +1,4 @@
-const CACHE = 'elaltosur-v42';
+const CACHE = 'elaltosur-v43';
 const FILES = ['./index.html', './medicamentos.json', './novedades.json', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

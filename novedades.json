@@ -2,6 +2,13 @@
   {
     "fecha": "2026-12-09",
     "tipo": "sinstock",
+    "codigo": "NC-G0209",
+    "nombre": "Oxitocina 5 UI/ml o 10 UI/ml Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-09",
+    "tipo": "sinstock",
     "codigo": "DSC054-SUS",
     "nombre": "Sutura poliglactina 910 (N°1) N°1 c/aguja Sobre estéril",
     "programa": "sus"
