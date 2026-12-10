@@ -1,6 +1,20 @@
 [
   {
     "fecha": "2026-12-10",
+    "tipo": "sinstock",
+    "codigo": "J0136-SUS",
+    "nombre": "Cloxacilina 1 g Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-10",
+    "tipo": "sinstock",
+    "codigo": "DTO023-SUS",
+    "nombre": "Máscara para nebulización Para adultos Pieza",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-10",
     "tipo": "ingreso",
     "codigo": "C0306-SUS",
     "nombre": "Hidroclorotiazida 50 mg Comprimido ranurado",

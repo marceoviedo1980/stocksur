@@ -652,16 +652,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "J0136-SUS",
-    "medicamento": "Cloxacilina",
-    "forma": "Inyectable",
-    "concentracion": "1 g",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "NC-J0167",
     "medicamento": "Colistina",
     "forma": "Inyectable",
@@ -1279,16 +1269,6 @@
     "medicamento": "Máscara para anestesia siliconada",
     "forma": "Pieza",
     "concentracion": "Adulto N° 3, N° 4, N° 5",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
-    "codigo": "DTO023-SUS",
-    "medicamento": "Máscara para nebulización",
-    "forma": "Pieza",
-    "concentracion": "Para adultos",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
