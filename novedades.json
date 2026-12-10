@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-10",
+    "tipo": "ingreso",
+    "codigo": "C0306-SUS",
+    "nombre": "Hidroclorotiazida 50 mg Comprimido ranurado",
+    "programa": "sus"
+  },
+  {
     "fecha": "2026-12-09",
     "tipo": "sinstock",
     "codigo": "NC-G0209",

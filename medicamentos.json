@@ -1035,6 +1035,16 @@
   },
   {
     "programa": "sus",
+    "codigo": "C0306-SUS",
+    "medicamento": "Hidroclorotiazida",
+    "forma": "Comprimido ranurado",
+    "concentracion": "50 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "D0704-SUS",
     "medicamento": "Hidrocortisona acetato",
     "forma": "Crema o Pomada",
