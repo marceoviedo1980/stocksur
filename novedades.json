@@ -1,6 +1,181 @@
 [
   {
     "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "J0111-SUS",
+    "nombre": "Amoxicilina + inhibidor betalactamasa 1 g + Según disponibilidad Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "J0171-SUS",
+    "nombre": "Amoxicilina + inhibidor betalactamasa 875 mg + Según disponibilidad Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "J0127-SUS",
+    "nombre": "Ciprofloxacina 500 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "J0504-SUS",
+    "nombre": "Aciclovir 400 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "C1001-SUS",
+    "nombre": "Atorvastatina 10 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "C0807-SUS",
+    "nombre": "Amlodipina 10 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "M0102-SUS",
+    "nombre": "Diclofenaco Sódico 50 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "M0103-SUS",
+    "nombre": "Diclofenaco Sódico 75 mg Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "M0111-SUS",
+    "nombre": "Meloxicam 15 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "N0215-SUS",
+    "nombre": "Tramadol 50 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "N0102-SUS",
+    "nombre": "Bupivacaina clorhidrato (pesada) 0,5% Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "N0303-SUS",
+    "nombre": "Ácido Valproico o Valproato sódico 500 mg Cápsula o Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "N0320-SUS",
+    "nombre": "Pregabalina 75 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "N0705-SUS",
+    "nombre": "Neostigmina 0,5 mg/ml Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "N0604-SUS",
+    "nombre": "Fluoxetina 20 mg Cápsula o Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "N0519-SUS",
+    "nombre": "Dexmedetomidina 100 mcg/ml Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "N0512-SUS",
+    "nombre": "Risperidona 3 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "B0504-SUS",
+    "nombre": "Bicarbonato de sodio 8% Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "B0522-SUS",
+    "nombre": "Solución Fisiológica 0,9% (500 ml) Solución parenteral de gran vo",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "B0529-SUS",
+    "nombre": "Solución ringer lactato 500 ml Solución parenteral de gran vo",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "A0201-SUS",
+    "nombre": "Hidróxido de aluminio y magnesio 1:1 Suspensión",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "A1102-SUS",
+    "nombre": "Ácido Ascórbico (Vitamina C) 500 mg/ml (2 ml) Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "A1106-SUS",
+    "nombre": "Complejo B (B1 + B6 + B12) Según concentración estándar Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "A1109-SUS",
+    "nombre": "Multivitaminas Según concentración estándar Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "A1107-SUS",
+    "nombre": "Complejo B (B1 + B6 + B12) Según concentra Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
     "tipo": "sinstock",
     "codigo": "A1105-SUS",
     "nombre": "Colecalciferol (Vitamina D3) 0,25 mcg Comprimido",

@@ -31,10 +31,30 @@
   },
   {
     "programa": "sus",
+    "codigo": "J0504-SUS",
+    "medicamento": "Aciclovir",
+    "forma": "Comprimido",
+    "concentracion": "400 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "B0101-SUS",
     "medicamento": "Ácido acetil salicílico",
     "forma": "Comprimido",
     "concentracion": "100 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "A1102-SUS",
+    "medicamento": "Ácido Ascórbico (Vitamina C)",
+    "forma": "Inyectable",
+    "concentracion": "500 mg/ml (2 ml)",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
@@ -54,6 +74,16 @@
     "codigo": "B0207-SUS",
     "medicamento": "Ácido Tranexámico",
     "forma": "Comprimido",
+    "concentracion": "500 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "N0303-SUS",
+    "medicamento": "Ácido Valproico o Valproato sódico",
+    "forma": "Cápsula o Comprimido",
     "concentracion": "500 mg",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
@@ -201,6 +231,16 @@
   },
   {
     "programa": "sus",
+    "codigo": "C0807-SUS",
+    "medicamento": "Amlodipina",
+    "forma": "Comprimido",
+    "concentracion": "10 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "J0105-SUS",
     "medicamento": "Amoxicilina",
     "forma": "Comprimido",
@@ -241,10 +281,40 @@
   },
   {
     "programa": "sus",
+    "codigo": "J0111-SUS",
+    "medicamento": "Amoxicilina + inhibidor betalactamasa",
+    "forma": "Inyectable",
+    "concentracion": "1 g + Según disponibilidad",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "J0171-SUS",
+    "medicamento": "Amoxicilina + inhibidor betalactamasa",
+    "forma": "Comprimido",
+    "concentracion": "875 mg + Según disponibilidad",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "J0112-SUS",
     "medicamento": "Ampicilina",
     "forma": "Inyectable",
     "concentracion": "1 g",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "C1001-SUS",
+    "medicamento": "Atorvastatina",
+    "forma": "Comprimido",
+    "concentracion": "10 mg",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
@@ -305,6 +375,16 @@
     "medicamento": "Betametasona (fosfato)",
     "forma": "Inyectable",
     "concentracion": "4 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "B0504-SUS",
+    "medicamento": "Bicarbonato de sodio",
+    "forma": "Inyectable",
+    "concentracion": "8%",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
@@ -373,6 +453,16 @@
     "programa": "sus",
     "codigo": "N0101-SUS",
     "medicamento": "Bupivacaina clorhidrato",
+    "forma": "Inyectable",
+    "concentracion": "0,5%",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "N0102-SUS",
+    "medicamento": "Bupivacaina clorhidrato (pesada)",
     "forma": "Inyectable",
     "concentracion": "0,5%",
     "cantidad": null,
@@ -571,6 +661,16 @@
   },
   {
     "programa": "sus",
+    "codigo": "J0127-SUS",
+    "medicamento": "Ciprofloxacina",
+    "forma": "Comprimido",
+    "concentracion": "500 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "DNP001-SUS",
     "medicamento": "Clamp umbilical con doble broche de seguridad",
     "forma": "Sobre estéril",
@@ -662,6 +762,26 @@
   },
   {
     "programa": "sus",
+    "codigo": "A1106-SUS",
+    "medicamento": "Complejo B (B1 + B6 + B12)",
+    "forma": "Comprimido",
+    "concentracion": "Según concentración estándar",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "A1107-SUS",
+    "medicamento": "Complejo B (B1 + B6 + B12)",
+    "forma": "Inyectable",
+    "concentracion": "Según concentra",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "V0802-SUS",
     "medicamento": "Contraste iodado",
     "forma": "Inyectable",
@@ -702,6 +822,16 @@
   },
   {
     "programa": "sus",
+    "codigo": "N0519-SUS",
+    "medicamento": "Dexmedetomidina",
+    "forma": "Inyectable",
+    "concentracion": "100 mcg/ml",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "N0505-SUS",
     "medicamento": "Diazepam",
     "forma": "Inyectable",
@@ -717,6 +847,26 @@
     "medicamento": "Diclofenaco Sódico",
     "forma": "Pomada o Gel",
     "concentracion": "1%",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "M0102-SUS",
+    "medicamento": "Diclofenaco Sódico",
+    "forma": "Comprimido",
+    "concentracion": "50 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "M0103-SUS",
+    "medicamento": "Diclofenaco Sódico",
+    "forma": "Inyectable",
+    "concentracion": "75 mg",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
@@ -915,6 +1065,16 @@
   },
   {
     "programa": "sus",
+    "codigo": "N0604-SUS",
+    "medicamento": "Fluoxetina",
+    "forma": "Cápsula o Comprimido",
+    "concentracion": "20 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "DL205-SUS",
     "medicamento": "Frascos de plástico de 100 ml -ORINA",
     "forma": "Con tapa rosca",
@@ -1049,6 +1209,16 @@
     "medicamento": "Hidrocortisona succinato sódico",
     "forma": "Inyectable",
     "concentracion": "100 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "A0201-SUS",
+    "medicamento": "Hidróxido de aluminio y magnesio",
+    "forma": "Suspensión",
+    "concentracion": "1:1",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
@@ -1305,6 +1475,16 @@
   },
   {
     "programa": "sus",
+    "codigo": "M0111-SUS",
+    "medicamento": "Meloxicam",
+    "forma": "Comprimido",
+    "concentracion": "15 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "N0205-SUS",
     "medicamento": "Metamizol (Dipirona)",
     "forma": "Inyectable",
@@ -1437,6 +1617,26 @@
   },
   {
     "programa": "sus",
+    "codigo": "A1109-SUS",
+    "medicamento": "Multivitaminas",
+    "forma": "Comprimido",
+    "concentracion": "Según concentración estándar",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "N0705-SUS",
+    "medicamento": "Neostigmina",
+    "forma": "Inyectable",
+    "concentracion": "0,5 mg/ml",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "J0151-SUS",
     "medicamento": "Nitrofurantoína",
     "forma": "Comprimido",
@@ -1547,6 +1747,16 @@
   },
   {
     "programa": "sus",
+    "codigo": "N0320-SUS",
+    "medicamento": "Pregabalina",
+    "forma": "Comprimido",
+    "concentracion": "75 mg",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "N0113-SUS",
     "medicamento": "Propofol",
     "forma": "Inyectable",
@@ -1582,6 +1792,16 @@
     "medicamento": "Retinol (Vitamina A)",
     "forma": "Cápsula o Perla",
     "concentracion": "200.000 UI",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "N0512-SUS",
+    "medicamento": "Risperidona",
+    "forma": "Comprimido",
+    "concentracion": "3 mg",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
@@ -1678,6 +1898,16 @@
   },
   {
     "programa": "sus",
+    "codigo": "B0522-SUS",
+    "medicamento": "Solución Fisiológica",
+    "forma": "Solución parenteral de gran vo",
+    "concentracion": "0,9% (500 ml)",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
     "codigo": "B0525-SUS",
     "medicamento": "Solución glucosada clorurada",
     "forma": "Solución parenteral de gran vo",
@@ -1692,6 +1922,16 @@
     "medicamento": "Solución ringer lactato",
     "forma": "Solución parenteral de gran vo",
     "concentracion": "1000 ml",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "B0529-SUS",
+    "medicamento": "Solución ringer lactato",
+    "forma": "Solución parenteral de gran vo",
+    "concentracion": "500 ml",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
@@ -1902,6 +2142,16 @@
     "medicamento": "Tramadol",
     "forma": "Inyectable",
     "concentracion": "100 mg/2 ml",
+    "cantidad": null,
+    "observacion": "SIN RESTRICCION",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "sus",
+    "codigo": "N0215-SUS",
+    "medicamento": "Tramadol",
+    "forma": "Comprimido",
+    "concentracion": "50 mg",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
