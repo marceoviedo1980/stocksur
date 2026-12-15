@@ -87,14 +87,14 @@
     "fecha": "2026-12-15",
     "tipo": "ingreso",
     "codigo": "N0303-SUS",
-    "nombre": "Ácido Valproico o Valproato sódico 500 mg Cápsula o Comprimido",
+    "nombre": "Ácido Valpróico ó Valproato sódico 500 mg Cápsula o Comprimido",
     "programa": "sus"
   },
   {
     "fecha": "2026-12-15",
     "tipo": "ingreso",
     "codigo": "N0320-SUS",
-    "nombre": "Pregabalina 75 mg Comprimido",
+    "nombre": "Pregabalina 75 mg Comprimido o Cápsula",
     "programa": "sus"
   },
   {
@@ -136,14 +136,14 @@
     "fecha": "2026-12-15",
     "tipo": "ingreso",
     "codigo": "B0522-SUS",
-    "nombre": "Solución Fisiológica 0,9% (500 ml) Solución parenteral de gran vo",
+    "nombre": "Solución Fisiológica 0,9% (500 ml) Solución parenteral de gran volumen",
     "programa": "sus"
   },
   {
     "fecha": "2026-12-15",
     "tipo": "ingreso",
     "codigo": "B0529-SUS",
-    "nombre": "Solución ringer lactato 500 ml Solución parenteral de gran vo",
+    "nombre": "Solución ringer lactato 500 ml Solución parenteral de gran volumen",
     "programa": "sus"
   },
   {
@@ -178,7 +178,7 @@
     "fecha": "2026-12-15",
     "tipo": "ingreso",
     "codigo": "A1107-SUS",
-    "nombre": "Complejo B (B1 + B6 + B12) Según concentra Inyectable",
+    "nombre": "Complejo B (B1 + B6 + B12) Según concentración estándar Inyectable",
     "programa": "sus"
   },
   {
