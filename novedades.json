@@ -1,5 +1,54 @@
 [
   {
+    "fecha": "2026-12-15",
+    "tipo": "sinstock",
+    "codigo": "A1105-SUS",
+    "nombre": "Colecalciferol (Vitamina D3) 0,25 mcg Comprimido",
+    "programa": "renal"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "DOT018-SR-SUS",
+    "nombre": "Apósitos adhesivos (10 x 12) Dimensiones 10 Sobre",
+    "programa": "renal"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "DAC041-SR-SUS",
+    "nombre": "Catéter doble lumen Calibre 12 FR 2 Sobre",
+    "programa": "renal"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "J0158-SUS",
+    "nombre": "Cefixima 400 mg Comprimido o Cápsula",
+    "programa": "cancer"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "J0126-SUS",
+    "nombre": "Ceftriaxona 1 g Inyectable",
+    "programa": "cancer"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "DMQ020-SUS",
+    "nombre": "Guantes quirúrgicos (6 1/2) N° 6 1/2 puño largo Sobre estéril",
+    "programa": "cancer"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
+    "codigo": "P0107-SUS",
+    "nombre": "Metronidazol 500 mg Inyectable",
+    "programa": "cancer"
+  },
+  {
     "fecha": "2026-12-10",
     "tipo": "sinstock",
     "codigo": "A0402-SUS",
