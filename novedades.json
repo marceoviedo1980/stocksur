@@ -2,6 +2,13 @@
   {
     "fecha": "2026-12-15",
     "tipo": "ingreso",
+    "codigo": "N0206-SUS",
+    "nombre": "Morfina 10 mg Cápsula o Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tipo": "ingreso",
     "codigo": "J0111-SUS",
     "nombre": "Amoxicilina + inhibidor betalactamasa 1 g + Según disponibilidad Inyectable",
     "programa": "sus"
