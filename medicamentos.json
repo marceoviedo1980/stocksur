@@ -1165,16 +1165,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "B0104-SUS",
-    "medicamento": "Heparina sódica",
-    "forma": "Inyectable",
-    "concentracion": "5.000 UI/ml",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "C0306-SUS",
     "medicamento": "Hidroclorotiazida",
     "forma": "Comprimido ranurado",

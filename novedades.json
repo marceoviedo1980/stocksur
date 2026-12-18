@@ -947,5 +947,12 @@
     "codigo": "M0104-SUS",
     "nombre": "Ibuprofeno 100 mg/5 ml Suspensión",
     "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-17",
+    "tipo": "sinstock",
+    "codigo": "B0104-SUS",
+    "nombre": "Heparina sódica 5.000 UI/ml Inyectable",
+    "programa": "sus"
   }
 ]
