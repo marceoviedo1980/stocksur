@@ -331,16 +331,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "J0162-SUS",
-    "medicamento": "Azitromicina",
-    "forma": "Suspensión",
-    "concentracion": "200 mg/5 ml",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": true
-  },
-  {
-    "programa": "sus",
     "codigo": "J0113-SUS",
     "medicamento": "Azitromicina",
     "forma": "Comprimido",
@@ -1249,16 +1239,6 @@
     "medicamento": "Hojas de bisturí N° 15",
     "forma": "Sobre estéril",
     "concentracion": "N° 15",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
-    "codigo": "M0104-SUS",
-    "medicamento": "Ibuprofeno",
-    "forma": "Suspensión",
-    "concentracion": "100 mg/5 ml",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
