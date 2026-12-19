@@ -954,5 +954,33 @@
     "codigo": "B0104-SUS",
     "nombre": "Heparina sódica 5.000 UI/ml Inyectable",
     "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-18",
+    "tipo": "sinstock",
+    "codigo": "C0302-SUS",
+    "nombre": "Espironolactona 100 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-18",
+    "tipo": "sinstock",
+    "codigo": "NC-J0175",
+    "nombre": "Piperacilina + Tazobactam 4 g/500 mg Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-18",
+    "tipo": "sinstock",
+    "codigo": "NC-J0167",
+    "nombre": "Colistina 100 mg Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-18",
+    "tipo": "ingreso",
+    "codigo": "B0104-SUS",
+    "nombre": "Heparina sódica 5.000 UI/ml Inyectable",
+    "programa": "sus"
   }
 ]
