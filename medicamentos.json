@@ -1235,16 +1235,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "NC-J0150",
-    "medicamento": "Imipenem + Cilastatina",
-    "forma": "Inyectable",
-    "concentracion": "500 mg + 500 mg",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "A1002-SUS",
     "medicamento": "Insulina recombinante humana NPH",
     "forma": "Inyectable",

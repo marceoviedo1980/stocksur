@@ -982,5 +982,12 @@
     "codigo": "B0104-SUS",
     "nombre": "Heparina sódica 5.000 UI/ml Inyectable",
     "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-19",
+    "tipo": "sinstock",
+    "codigo": "NC-J0150",
+    "nombre": "Imipenem + Cilastatina 500 mg + 500 mg Inyectable",
+    "programa": "sus"
   }
 ]
