@@ -411,16 +411,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "A0602-SUS",
-    "medicamento": "Bisacodilo",
-    "forma": "Comprimido",
-    "concentracion": "5 mg",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "DB019-SUS",
     "medicamento": "Bolsa EVA (2000 ml)",
     "forma": "Bolsa estéril",
@@ -515,16 +505,6 @@
     "medicamento": "Carvedilol",
     "forma": "Comprimido",
     "concentracion": "12,5 mg",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
-    "codigo": "C0704-SUS",
-    "medicamento": "Carvedilol",
-    "forma": "Comprimido",
-    "concentracion": "6,25 mg",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false

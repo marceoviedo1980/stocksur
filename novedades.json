@@ -989,5 +989,19 @@
     "codigo": "NC-J0150",
     "nombre": "Imipenem + Cilastatina 500 mg + 500 mg Inyectable",
     "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-20",
+    "tipo": "sinstock",
+    "codigo": "C0704-SUS",
+    "nombre": "Carvedilol 6,25 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-20",
+    "tipo": "sinstock",
+    "codigo": "A0602-SUS",
+    "nombre": "Bisacodilo 5 mg Comprimido",
+    "programa": "sus"
   }
 ]
