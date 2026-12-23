@@ -591,16 +591,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "J0123-SUS",
-    "medicamento": "Cefradina",
-    "forma": "Cápsula o Comprimido",
-    "concentracion": "500 mg",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "J0126-SUS",
     "medicamento": "Ceftriaxona",
     "forma": "Inyectable",
@@ -2146,16 +2136,6 @@
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
-    "codigo": "D-A1206",
-    "medicamento": "Zinc (como sulfato)",
-    "forma": "Comprimido",
-    "concentracion": "20 mg",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": true
   },
   {
     "programa": "renal",

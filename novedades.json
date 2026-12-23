@@ -1003,5 +1003,19 @@
     "codigo": "A0602-SUS",
     "nombre": "Bisacodilo 5 mg Comprimido",
     "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-23",
+    "tipo": "sinstock",
+    "codigo": "J0123-SUS",
+    "nombre": "Cefradina 500 mg Cápsula o Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-23",
+    "tipo": "sinstock",
+    "codigo": "D-A1206",
+    "nombre": "Zinc (como sulfato) 20 mg Comprimido",
+    "programa": "sus"
   }
 ]
