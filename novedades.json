@@ -1038,12 +1038,5 @@
     "codigo": "J0405-PR-TB",
     "nombre": "Etambutol 400 mg Comprimido",
     "programa": "tb"
-  },
-  {
-    "fecha": "2026-12-24",
-    "tipo": "sinstock",
-    "codigo": "OM10-PR-TB",
-    "nombre": "Etambutol 100 mg Tableta",
-    "programa": "tb"
   }
 ]
