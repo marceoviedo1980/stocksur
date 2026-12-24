@@ -1017,5 +1017,19 @@
     "codigo": "D-A1206",
     "nombre": "Zinc (como sulfato) 20 mg Comprimido",
     "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-24",
+    "tipo": "sinstock",
+    "codigo": "N0303-SUS",
+    "nombre": "Ácido Valpróico ó Valproato sódico 500 mg Cápsula o Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-24",
+    "tipo": "sinstock",
+    "codigo": "J0137-SUS",
+    "nombre": "Cotrimoxazol (Sulfametoxazol + Trimetoprima) 800 mg + 160 mg Comprimido",
+    "programa": "sus"
   }
 ]

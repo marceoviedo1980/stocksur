@@ -81,16 +81,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "N0303-SUS",
-    "medicamento": "Ácido Valpróico ó Valproato sódico",
-    "forma": "Cápsula o Comprimido",
-    "concentracion": "500 mg",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "M0504-LCC-SUS",
     "medicamento": "Ácido Zoledrónico",
     "forma": "Inyectable",
@@ -749,16 +739,6 @@
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": true
-  },
-  {
-    "programa": "sus",
-    "codigo": "J0137-SUS",
-    "medicamento": "Cotrimoxazol (Sulfametoxazol + Trimetoprima)",
-    "forma": "Comprimido",
-    "concentracion": "800 mg + 160 mg",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
   },
   {
     "programa": "sus",
