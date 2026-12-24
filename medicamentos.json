@@ -4256,26 +4256,6 @@
   },
   {
     "programa": "tb",
-    "codigo": "J0405-PR-TB",
-    "medicamento": "Etambutol",
-    "forma": "Comprimido",
-    "concentracion": "400 mg",
-    "cantidad": 77,
-    "observacion": "",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "tb",
-    "codigo": "OM10-PR-TB",
-    "medicamento": "Etambutol",
-    "forma": "Tableta",
-    "concentracion": "100 mg",
-    "cantidad": 42,
-    "observacion": "",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "tb",
     "codigo": "J0407-PR-TB",
     "medicamento": "Isoniazida (INH)",
     "forma": "Comprimido",
