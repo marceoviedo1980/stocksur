@@ -571,16 +571,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "NC-J0122",
-    "medicamento": "Cefotaxima",
-    "forma": "Inyectable",
-    "concentracion": "1 g",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "J0126-SUS",
     "medicamento": "Ceftriaxona",
     "forma": "Inyectable",
@@ -1612,16 +1602,6 @@
     "medicamento": "Paracetamol (Acetaminofeno)",
     "forma": "Gotas",
     "concentracion": "100 mg/ml",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
-    "codigo": "N0218-SUS",
-    "medicamento": "Paracetamol (Acetaminofeno)",
-    "forma": "Inyectable",
-    "concentracion": "1 gr",
     "cantidad": null,
     "observacion": "SIN RESTRICCION",
     "baja_rotacion": false

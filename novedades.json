@@ -1038,5 +1038,19 @@
     "codigo": "J0405-PR-TB",
     "nombre": "Etambutol 400 mg Comprimido",
     "programa": "tb"
+  },
+  {
+    "fecha": "2026-12-26",
+    "tipo": "sinstock",
+    "codigo": "NC-J0122",
+    "nombre": "Cefotaxima 1 g Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-26",
+    "tipo": "sinstock",
+    "codigo": "N0218-SUS",
+    "nombre": "Paracetamol (Acetaminofeno) 1 gr Inyectable",
+    "programa": "sus"
   }
 ]
