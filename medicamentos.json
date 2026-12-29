@@ -2083,7 +2083,7 @@
     "medicamento": "Acido citrico",
     "forma": "Solución",
     "concentracion": "50% (5 Litros)",
-    "cantidad": 16,
+    "cantidad": 82,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2103,7 +2103,7 @@
     "medicamento": "Ácido peracético 2%",
     "forma": "Bidón",
     "concentracion": "Solución 2%",
-    "cantidad": 30,
+    "cantidad": 206,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2123,7 +2123,7 @@
     "medicamento": "Aguja para Fístula Arterial venosa",
     "forma": "Sobre",
     "concentracion": "Par N° 17",
-    "cantidad": 557,
+    "cantidad": 513,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2133,7 +2133,7 @@
     "medicamento": "Albúmina humana",
     "forma": "Inyectable",
     "concentracion": "20%",
-    "cantidad": 37,
+    "cantidad": 34,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2143,7 +2143,7 @@
     "medicamento": "Amlodipina",
     "forma": "Comprimido",
     "concentracion": "10 mg",
-    "cantidad": 2230,
+    "cantidad": 5230,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2153,7 +2153,7 @@
     "medicamento": "Apósitos adhesivos (10 x 12)",
     "forma": "Sobre",
     "concentracion": "Dimensiones 10",
-    "cantidad": 2988,
+    "cantidad": 2939,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2173,7 +2173,7 @@
     "medicamento": "Barbijo (pieza)",
     "forma": "Pieza",
     "concentracion": "Pieza",
-    "cantidad": 8423,
+    "cantidad": 8336,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2259,11 +2259,21 @@
   },
   {
     "programa": "renal",
+    "codigo": "J0127-SUS",
+    "medicamento": "Ciprofloxacina",
+    "forma": "Comprimido",
+    "concentracion": "500 mg",
+    "cantidad": 100,
+    "observacion": "",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "renal",
     "codigo": "R0601-SUS",
     "medicamento": "Clorfenamina (Clorfeniramina)",
     "forma": "Comprimido",
     "concentracion": "4 mg",
-    "cantidad": 73,
+    "cantidad": 63,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2309,11 +2319,21 @@
   },
   {
     "programa": "renal",
+    "codigo": "A1106-SUS",
+    "medicamento": "Complejo B (B1 + B6 + B12)",
+    "forma": "Comprimido",
+    "concentracion": "Según concentración estándar",
+    "cantidad": 2880,
+    "observacion": "",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "renal",
     "codigo": "H0204-SUS",
     "medicamento": "Dexametasona",
     "forma": "Inyectable",
     "concentracion": "4 mg/ml",
-    "cantidad": 130,
+    "cantidad": 124,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2329,11 +2349,31 @@
   },
   {
     "programa": "renal",
+    "codigo": "M0103-SUS",
+    "medicamento": "Diclofenaco Sódico",
+    "forma": "Inyectable",
+    "concentracion": "75 mg",
+    "cantidad": 178,
+    "observacion": "",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "renal",
     "codigo": "J0141-SUS",
     "medicamento": "Dicloxacilina sódica",
     "forma": "Cápsula",
     "concentracion": "500 mg",
     "cantidad": 22,
+    "observacion": "",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "renal",
+    "codigo": "NC-J0144",
+    "medicamento": "Doxiciclina",
+    "forma": "Cápsula o Comprimido",
+    "concentracion": "100 mg",
+    "cantidad": 80,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2373,7 +2413,7 @@
     "medicamento": "Equipo de venoclisis",
     "forma": "Sobre estéril",
     "concentracion": "C/control d goteo, aguja Nº 21",
-    "cantidad": 749,
+    "cantidad": 731,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2393,7 +2433,7 @@
     "medicamento": "Eritropoyetina",
     "forma": "Inyectable",
     "concentracion": "10.000 UI",
-    "cantidad": 1459,
+    "cantidad": 1446,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2413,7 +2453,7 @@
     "medicamento": "Filtro para hemodiálisis N°8",
     "forma": "Sobre",
     "concentracion": "Libre de polisu",
-    "cantidad": 213,
+    "cantidad": 208,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2443,7 +2483,7 @@
     "medicamento": "Gorras descartables",
     "forma": "pieza",
     "concentracion": "pieza",
-    "cantidad": 8423,
+    "cantidad": 8336,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2453,7 +2493,7 @@
     "medicamento": "Guantes descartables",
     "forma": "Caja x 100 unidades",
     "concentracion": "De latex talla M",
-    "cantidad": 120,
+    "cantidad": 420,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2463,7 +2503,7 @@
     "medicamento": "Guantes descartables",
     "forma": "Caja x 100 unidades",
     "concentracion": "De latex talla S",
-    "cantidad": 110,
+    "cantidad": 375,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2473,7 +2513,7 @@
     "medicamento": "Guantes quirúrgicos (6 1/2)",
     "forma": "Sobre",
     "concentracion": "N° 6 1/2 puño l",
-    "cantidad": 1139,
+    "cantidad": 1052,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2493,7 +2533,7 @@
     "medicamento": "Heparina sódica",
     "forma": "Inyectable",
     "concentracion": "5.000 UI/ml",
-    "cantidad": 1323,
+    "cantidad": 1261,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2503,7 +2543,7 @@
     "medicamento": "Hierro",
     "forma": "Inyectable",
     "concentracion": "100 mg - IM o IV",
-    "cantidad": 437,
+    "cantidad": 403,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2553,7 +2593,7 @@
     "medicamento": "Jeringa descartable (10ml)",
     "forma": "Sobre estéril",
     "concentracion": "10ml c/aguja 21x1 1/2\" c/rosca",
-    "cantidad": 144,
+    "cantidad": 109,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2563,7 +2603,7 @@
     "medicamento": "Jeringa descartable (20ml)",
     "forma": "Sobre estéril",
     "concentracion": "20ml c/aguja 21x1 1/2\" c/rosca",
-    "cantidad": 1587,
+    "cantidad": 1467,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2573,7 +2613,7 @@
     "medicamento": "Jeringa descartable (3ml)",
     "forma": "Sobre estéril",
     "concentracion": "3 ml c/aguja 21x1 1/2\" c/rosca",
-    "cantidad": 2544,
+    "cantidad": 2500,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2653,7 +2693,7 @@
     "medicamento": "Lidocaína clorhidrato sin conservante",
     "forma": "Inyectable",
     "concentracion": "2%",
-    "cantidad": 5,
+    "cantidad": 55,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2663,7 +2703,7 @@
     "medicamento": "Línea Arteriovenosa",
     "forma": "Pieza",
     "concentracion": "Pieza.",
-    "cantidad": 175,
+    "cantidad": 270,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2693,7 +2733,7 @@
     "medicamento": "Losartán",
     "forma": "Comprimido",
     "concentracion": "50 mg",
-    "cantidad": 2130,
+    "cantidad": 8100,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2713,7 +2753,7 @@
     "medicamento": "Metamizol (Dipirona)",
     "forma": "Inyectable",
     "concentracion": "1 g",
-    "cantidad": 203,
+    "cantidad": 177,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2784,7 +2824,7 @@
     "medicamento": "Omeprazol",
     "forma": "Cápsula",
     "concentracion": "20 mg",
-    "cantidad": 823,
+    "cantidad": 5023,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2814,7 +2854,7 @@
     "medicamento": "Paracetamol (Acetaminofeno)",
     "forma": "Comprimido",
     "concentracion": "500 mg",
-    "cantidad": 500,
+    "cantidad": 490,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2824,7 +2864,7 @@
     "medicamento": "Solucion Acida",
     "forma": "Solución",
     "concentracion": "Según disponibilidad",
-    "cantidad": 71,
+    "cantidad": 907,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2834,7 +2874,7 @@
     "medicamento": "Solución Básica",
     "forma": "Solución",
     "concentracion": "Según disponibilidad",
-    "cantidad": 64,
+    "cantidad": 906,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2855,6 +2895,16 @@
     "forma": "Solución parenteral de gran volumen",
     "concentracion": "5% (500 ml)",
     "cantidad": 28,
+    "observacion": "",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "renal",
+    "codigo": "B0519-SUS",
+    "medicamento": "Solución de glucosa",
+    "forma": "Solución parenteral de gran volumen",
+    "concentracion": "50% (500 ml)",
+    "cantidad": 32,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2884,7 +2934,7 @@
     "medicamento": "Solución Fisiológica",
     "forma": "Solución parenteral de gran volumen",
     "concentracion": "0,9% (1.000 ml)",
-    "cantidad": 190,
+    "cantidad": 376,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2914,7 +2964,7 @@
     "medicamento": "Tela adhesiva color piel",
     "forma": "Rollo",
     "concentracion": "1\"",
-    "cantidad": 315,
+    "cantidad": 555,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2924,7 +2974,7 @@
     "medicamento": "Tela adhesiva color piel",
     "forma": "Rollo",
     "concentracion": "2\"",
-    "cantidad": 70,
+    "cantidad": 316,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2944,7 +2994,7 @@
     "medicamento": "Transductor",
     "forma": "Pieza",
     "concentracion": "Pieza.",
-    "cantidad": 1181,
+    "cantidad": 2094,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2954,7 +3004,7 @@
     "medicamento": "Ungüento dérmico eucalipto mentol",
     "forma": "Ungüento o crema",
     "concentracion": "Según disponibilidad",
-    "cantidad": 4,
+    "cantidad": 54,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2984,7 +3034,7 @@
     "medicamento": "Ácido fólico",
     "forma": "Comprimido",
     "concentracion": "5 mg",
-    "cantidad": 70,
+    "cantidad": 40,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2994,7 +3044,7 @@
     "medicamento": "Agua para inyección",
     "forma": "Inyectable",
     "concentracion": "5 ml",
-    "cantidad": 113,
+    "cantidad": 111,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3054,7 +3104,7 @@
     "medicamento": "Bigotera para oxígeno",
     "forma": "Pieza",
     "concentracion": "Adulto siliconado",
-    "cantidad": 15,
+    "cantidad": 14,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3077,7 +3127,7 @@
     "medicamento": "Bolsa EVA (500 ml)",
     "forma": "Bolsa estéril",
     "concentracion": "Con equipo 500 ml",
-    "cantidad": 360,
+    "cantidad": 344,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3087,7 +3137,7 @@
     "medicamento": "Bolsa simple de transfusión (sangría)",
     "forma": "Sobre estéril",
     "concentracion": "Pieza",
-    "cantidad": 16,
+    "cantidad": 3,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3107,7 +3157,7 @@
     "medicamento": "Capecitabine",
     "forma": "Comprimido",
     "concentracion": "500 mg",
-    "cantidad": 2980,
+    "cantidad": 2630,
     "observacion": "",
     "baja_rotacion": false,
     "alertas": [
@@ -3120,7 +3170,7 @@
     "medicamento": "Carboplatino",
     "forma": "Inyectable",
     "concentracion": "450 mg",
-    "cantidad": 190,
+    "cantidad": 175,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3130,7 +3180,7 @@
     "medicamento": "Catéter venoso periférico (N°18)",
     "forma": "Sobre estéril",
     "concentracion": "Nº 18Gx1 1/2\"c/aletas de fij.",
-    "cantidad": 18,
+    "cantidad": 16,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3140,7 +3190,7 @@
     "medicamento": "Catéter venoso periférico (N°20)",
     "forma": "Sobre estéril",
     "concentracion": "Nº 20Gx1 1/2\" c/aletas de fij.",
-    "cantidad": 145,
+    "cantidad": 130,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3150,7 +3200,7 @@
     "medicamento": "Catéter venoso periférico (N°22)",
     "forma": "Sobre estéril",
     "concentracion": "Nº 22 G x 1\"c/aletas de fij.",
-    "cantidad": 490,
+    "cantidad": 437,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3160,7 +3210,7 @@
     "medicamento": "Catéter venoso periférico (N°24)",
     "forma": "Sobre estéril",
     "concentracion": "Nº 24 Gx1/2\" c/aletas de fij.",
-    "cantidad": 44,
+    "cantidad": 40,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3170,7 +3220,7 @@
     "medicamento": "Cefixima",
     "forma": "Comprimido o Cápsula",
     "concentracion": "400 mg",
-    "cantidad": 133,
+    "cantidad": 123,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3180,7 +3230,7 @@
     "medicamento": "Ceftriaxona",
     "forma": "Inyectable",
     "concentracion": "1 g",
-    "cantidad": 48,
+    "cantidad": 36,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3190,7 +3240,7 @@
     "medicamento": "Ciclofosfamida",
     "forma": "Inyectable",
     "concentracion": "1 g",
-    "cantidad": 349,
+    "cantidad": 340,
     "observacion": "",
     "baja_rotacion": false,
     "alertas": [
@@ -3214,7 +3264,7 @@
     "medicamento": "Cisplatino",
     "forma": "Inyectable",
     "concentracion": "50 mg",
-    "cantidad": 188,
+    "cantidad": 184,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3224,7 +3274,7 @@
     "medicamento": "Citarabina",
     "forma": "Inyectable",
     "concentracion": "500 mg",
-    "cantidad": 19,
+    "cantidad": 17,
     "observacion": "",
     "baja_rotacion": true,
     "alertas": [
@@ -3248,7 +3298,7 @@
     "medicamento": "Contraste iodado",
     "forma": "Inyectable",
     "concentracion": "Según disponibilidad (50 ml)",
-    "cantidad": 167,
+    "cantidad": 139,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3258,7 +3308,7 @@
     "medicamento": "Cotrimoxazol (Sulfametoxazol + Trimetoprima)",
     "forma": "Comprimido",
     "concentracion": "800 mg + 160 mg",
-    "cantidad": 26,
+    "cantidad": 14,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3278,7 +3328,7 @@
     "medicamento": "Dexametasona",
     "forma": "Comprimido",
     "concentracion": "4 mg",
-    "cantidad": 685,
+    "cantidad": 557,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3288,7 +3338,7 @@
     "medicamento": "Dexametasona",
     "forma": "Inyectable",
     "concentracion": "4 mg/ml",
-    "cantidad": 560,
+    "cantidad": 2287,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3298,7 +3348,7 @@
     "medicamento": "Diclofenaco Sódico",
     "forma": "Pomada o Gel",
     "concentracion": "1%",
-    "cantidad": 3,
+    "cantidad": 52,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3308,7 +3358,7 @@
     "medicamento": "Dicloxacilina sódica",
     "forma": "Cápsula",
     "concentracion": "500 mg",
-    "cantidad": 16,
+    "cantidad": 295,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3318,7 +3368,7 @@
     "medicamento": "Docetaxel",
     "forma": "Inyectable",
     "concentracion": "40 mg/ml (2ml) 80MG",
-    "cantidad": 157,
+    "cantidad": 148,
     "observacion": "",
     "baja_rotacion": false,
     "alertas": [
@@ -3341,7 +3391,7 @@
     "medicamento": "Doxiciclina",
     "forma": "Cápsula o Comprimido",
     "concentracion": "100 mg",
-    "cantidad": 16,
+    "cantidad": 166,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3351,7 +3401,7 @@
     "medicamento": "Doxorrubicina liposomal pegilada",
     "forma": "Inyectable",
     "concentracion": "20 mg/ 10 ml",
-    "cantidad": 87,
+    "cantidad": 76,
     "observacion": "",
     "baja_rotacion": true,
     "alertas": [
@@ -3364,7 +3414,7 @@
     "medicamento": "Doxorubicina clorhidrato (Adriamicina clorh.)",
     "forma": "Inyectable",
     "concentracion": "50 mg",
-    "cantidad": 341,
+    "cantidad": 324,
     "observacion": "",
     "baja_rotacion": true,
     "alertas": [
@@ -3378,7 +3428,7 @@
     "medicamento": "Equipo de trasfusión",
     "forma": "Sobre estéril",
     "concentracion": "Bolsa C/cámara goteo flexible",
-    "cantidad": 10,
+    "cantidad": 23,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3388,7 +3438,7 @@
     "medicamento": "Equipo de venoclisis",
     "forma": "Sobre estéril",
     "concentracion": "C/control d goteo, aguja Nº 21",
-    "cantidad": 534,
+    "cantidad": 400,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3412,7 +3462,7 @@
     "medicamento": "Filgrastrim",
     "forma": "Inyectable",
     "concentracion": "300 mcg/ml",
-    "cantidad": 142,
+    "cantidad": 135,
     "observacion": "",
     "baja_rotacion": false,
     "alertas": [
@@ -3449,7 +3499,7 @@
     "medicamento": "Frascos de plástico de 100 ml -ORINA",
     "forma": "Con tapa rosca",
     "concentracion": "Pieza",
-    "cantidad": 17,
+    "cantidad": 15,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3462,19 +3512,6 @@
     "cantidad": 39,
     "observacion": "",
     "baja_rotacion": false
-  },
-  {
-    "programa": "cancer",
-    "codigo": "L0118-LCC-SUS",
-    "medicamento": "Gemcitabina",
-    "forma": "Inyectable",
-    "concentracion": "1 g",
-    "cantidad": 9,
-    "observacion": "",
-    "baja_rotacion": false,
-    "alertas": [
-      "ruptura"
-    ]
   },
   {
     "programa": "cancer",
@@ -3522,7 +3559,7 @@
     "medicamento": "Hidrocortisona acetato",
     "forma": "Crema o Pomada",
     "concentracion": "1%",
-    "cantidad": 50,
+    "cantidad": 48,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3532,7 +3569,7 @@
     "medicamento": "Hidrocortisona succinato sódico",
     "forma": "Inyectable",
     "concentracion": "100 mg",
-    "cantidad": 36,
+    "cantidad": 33,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3552,7 +3589,7 @@
     "medicamento": "Jeringa descartable (10ml)",
     "forma": "Sobre estéril",
     "concentracion": "10ml c/aguja 21x1 1/2\" c/rosca",
-    "cantidad": 942,
+    "cantidad": 875,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3562,7 +3599,7 @@
     "medicamento": "Jeringa descartable (20ml)",
     "forma": "Sobre estéril",
     "concentracion": "20ml c/aguja 21x1 1/2\" c/rosca",
-    "cantidad": 27,
+    "cantidad": 752,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3572,7 +3609,7 @@
     "medicamento": "Jeringa descartable (50ml)",
     "forma": "Sobre estéril",
     "concentracion": "50 ml Luer",
-    "cantidad": 103,
+    "cantidad": 50,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3582,7 +3619,7 @@
     "medicamento": "Jeringa descartable (5ml)",
     "forma": "Sobre estéril",
     "concentracion": "5ml c/aguja 21x1 1/2\" c/rosca",
-    "cantidad": 144,
+    "cantidad": 277,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3602,7 +3639,7 @@
     "medicamento": "Letrozol",
     "forma": "Comprimido",
     "concentracion": "2,5 mg",
-    "cantidad": 1740,
+    "cantidad": 1590,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3655,7 +3692,7 @@
     "medicamento": "Llave de 3 vías c/a",
     "forma": "Sobre estéril",
     "concentracion": "Con alargador 50 cm - 10cm",
-    "cantidad": 101,
+    "cantidad": 85,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3665,7 +3702,7 @@
     "medicamento": "Llave de 3 vías s/a",
     "forma": "Sobre estéril",
     "concentracion": "Sin alargador",
-    "cantidad": 41,
+    "cantidad": 500,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3712,7 +3749,7 @@
     "medicamento": "Metamizol (Dipirona)",
     "forma": "Inyectable",
     "concentracion": "1 g",
-    "cantidad": 188,
+    "cantidad": 179,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3722,7 +3759,7 @@
     "medicamento": "Metoclopramida",
     "forma": "Comprimido",
     "concentracion": "10 mg",
-    "cantidad": 130,
+    "cantidad": 392,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3756,7 +3793,7 @@
     "medicamento": "Metronidazol",
     "forma": "Inyectable",
     "concentracion": "500 mg",
-    "cantidad": 18,
+    "cantidad": 3,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3766,7 +3803,7 @@
     "medicamento": "Metotrexato",
     "forma": "Inyectable",
     "concentracion": "50 mg",
-    "cantidad": 16,
+    "cantidad": 15,
     "observacion": "",
     "baja_rotacion": true,
     "alertas": [
@@ -3790,7 +3827,7 @@
     "medicamento": "Microgotero",
     "forma": "Sobre estéril",
     "concentracion": "c/deposito rigido 100ml-150ml",
-    "cantidad": 96,
+    "cantidad": 93,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3821,7 +3858,7 @@
     "medicamento": "Multivitaminas",
     "forma": "Jarabe",
     "concentracion": "Según concentración estándar",
-    "cantidad": 100,
+    "cantidad": 87,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3851,7 +3888,7 @@
     "medicamento": "Omeprazol",
     "forma": "Inyectable",
     "concentracion": "40 mg/ml",
-    "cantidad": 108,
+    "cantidad": 465,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3861,7 +3898,7 @@
     "medicamento": "Ondansetrón",
     "forma": "Inyectable",
     "concentracion": "8 mg",
-    "cantidad": 133,
+    "cantidad": 446,
     "observacion": "",
     "baja_rotacion": true,
     "alertas": [
@@ -3874,7 +3911,7 @@
     "medicamento": "Oxaliplatino",
     "forma": "Inyectable",
     "concentracion": "100 mg",
-    "cantidad": 115,
+    "cantidad": 105,
     "observacion": "",
     "baja_rotacion": true,
     "alertas": [
@@ -3888,7 +3925,7 @@
     "medicamento": "Oxígeno",
     "forma": "Gas",
     "concentracion": "93% - 99%",
-    "cantidad": 191,
+    "cantidad": 190,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3898,7 +3935,7 @@
     "medicamento": "Paclitaxel",
     "forma": "Inyectable",
     "concentracion": "300 mg/50 ml",
-    "cantidad": 646,
+    "cantidad": 631,
     "observacion": "",
     "baja_rotacion": true,
     "alertas": [
@@ -3912,7 +3949,7 @@
     "medicamento": "Paracetamol (Acetaminofeno)",
     "forma": "Comprimido",
     "concentracion": "500 mg",
-    "cantidad": 485,
+    "cantidad": 479,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3922,7 +3959,7 @@
     "medicamento": "Paracetamol (Acetaminofeno)",
     "forma": "Inyectable",
     "concentracion": "1 gr",
-    "cantidad": 2,
+    "cantidad": 21,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3946,7 +3983,7 @@
     "medicamento": "Pertuzumab",
     "forma": "Inyectable",
     "concentracion": "420 mg/14 ml",
-    "cantidad": 17,
+    "cantidad": 16,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -3962,11 +3999,21 @@
   },
   {
     "programa": "cancer",
+    "codigo": "N0320-SUS",
+    "medicamento": "Pregabalina",
+    "forma": "Comprimido o Cápsula",
+    "concentracion": "75 mg",
+    "cantidad": 500,
+    "observacion": "",
+    "baja_rotacion": false
+  },
+  {
+    "programa": "cancer",
     "codigo": "L0141-LCC-SUS",
     "medicamento": "Rituximab",
     "forma": "Inyectable",
     "concentracion": "500 mg/50 ml",
-    "cantidad": 33,
+    "cantidad": 28,
     "observacion": "",
     "baja_rotacion": false,
     "alertas": [
@@ -3980,7 +4027,7 @@
     "medicamento": "Solución de glucosa",
     "forma": "Solución parenteral de gran volumen",
     "concentracion": "5% (500 ml)",
-    "cantidad": 60,
+    "cantidad": 27,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -4000,7 +4047,7 @@
     "medicamento": "Solución Fisiológica",
     "forma": "Solución parenteral de gran volumen",
     "concentracion": "0,9% (500 ml)",
-    "cantidad": 2092,
+    "cantidad": 2017,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -4010,7 +4057,7 @@
     "medicamento": "Solución Fisiológica",
     "forma": "Solución parenteral de gran volumen",
     "concentracion": "0,9% (1.000 ml)",
-    "cantidad": 67,
+    "cantidad": 141,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -4030,7 +4077,7 @@
     "medicamento": "Solución ringer normal",
     "forma": "Solución parenteral de gran volumen",
     "concentracion": "1.000 ml",
-    "cantidad": 21,
+    "cantidad": 17,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -4080,7 +4127,7 @@
     "medicamento": "Sulfato ferroso + Ac. Fólico + Vitamina C",
     "forma": "Comprimido",
     "concentracion": "200 mg + 0,5 mg + 150 mg",
-    "cantidad": 70,
+    "cantidad": 40,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -4090,7 +4137,7 @@
     "medicamento": "Tapón heparinizado",
     "forma": "Pieza",
     "concentracion": "Pieza",
-    "cantidad": 33,
+    "cantidad": 31,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -4100,7 +4147,7 @@
     "medicamento": "Temozolomida",
     "forma": "Cápsula",
     "concentracion": "100 mg",
-    "cantidad": 948,
+    "cantidad": 928,
     "observacion": "",
     "baja_rotacion": true,
     "alertas": [
@@ -4124,7 +4171,7 @@
     "medicamento": "Tramadol",
     "forma": "Comprimido",
     "concentracion": "50 mg",
-    "cantidad": 180,
+    "cantidad": 480,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -4134,7 +4181,7 @@
     "medicamento": "Trastuzumab",
     "forma": "Inyectable",
     "concentracion": "440 mg",
-    "cantidad": 21,
+    "cantidad": 19,
     "observacion": "",
     "baja_rotacion": true,
     "alertas": [
@@ -4176,7 +4223,7 @@
     "medicamento": "Vincristina",
     "forma": "Inyectable",
     "concentracion": "1 mg/ml (1ML)",
-    "cantidad": 161,
+    "cantidad": 149,
     "observacion": "",
     "baja_rotacion": true,
     "alertas": [
@@ -4190,7 +4237,7 @@
     "medicamento": "Zinc (como sulfato)",
     "forma": "Comprimido",
     "concentracion": "20 mg",
-    "cantidad": 40,
+    "cantidad": 240,
     "observacion": "",
     "baja_rotacion": false
   },

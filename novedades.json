@@ -2,6 +2,55 @@
   {
     "fecha": "2026-12-29",
     "tipo": "sinstock",
+    "codigo": "L0118-LCC-SUS",
+    "nombre": "Gemcitabina 1 g Inyectable",
+    "programa": "cancer"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "ingreso",
+    "codigo": "N0320-SUS",
+    "nombre": "Pregabalina 75 mg Comprimido o Cápsula",
+    "programa": "cancer"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "ingreso",
+    "codigo": "B0519-SUS",
+    "nombre": "Solución de glucosa 50% (500 ml) Solución parenteral de gran volumen",
+    "programa": "renal"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "ingreso",
+    "codigo": "NC-J0144",
+    "nombre": "Doxiciclina 100 mg Cápsula o Comprimido",
+    "programa": "renal"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "ingreso",
+    "codigo": "M0103-SUS",
+    "nombre": "Diclofenaco Sódico 75 mg Inyectable",
+    "programa": "renal"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "ingreso",
+    "codigo": "A1106-SUS",
+    "nombre": "Complejo B (B1 + B6 + B12) Según concentración estándar Comprimido",
+    "programa": "renal"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "ingreso",
+    "codigo": "J0127-SUS",
+    "nombre": "Ciprofloxacina 500 mg Comprimido",
+    "programa": "renal"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "sinstock",
     "codigo": "OM10-PR-TB",
     "nombre": "Etambutol 100 mg Tableta",
     "programa": "tb"
