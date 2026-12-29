@@ -1,5 +1,33 @@
 [
   {
+    "fecha": "2026-12-29",
+    "tipo": "sinstock",
+    "codigo": "B0301-SUS",
+    "nombre": "Ácido fólico 5 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "sinstock",
+    "codigo": "A0307-SUS",
+    "nombre": "Metoclopramida 10 mg Comprimido",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "sinstock",
+    "codigo": "A0401-SUS",
+    "nombre": "Ondansetrón 8 mg Inyectable",
+    "programa": "sus"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "sinstock",
+    "codigo": "DSC043-SUS",
+    "nombre": "Sutura nylon N°3/0 c/aguja 2.5 cm cuticular Sobre esteril",
+    "programa": "sus"
+  },
+  {
     "fecha": "2026-12-15",
     "tipo": "ingreso",
     "codigo": "N0206-SUS",
