@@ -2,6 +2,13 @@
   {
     "fecha": "2026-12-29",
     "tipo": "sinstock",
+    "codigo": "OM10-PR-TB",
+    "nombre": "Etambutol 100 mg Tableta",
+    "programa": "tb"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tipo": "sinstock",
     "codigo": "B0301-SUS",
     "nombre": "Ácido fólico 5 mg Comprimido",
     "programa": "sus"
