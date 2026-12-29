@@ -2232,7 +2232,7 @@
     "codigo": "DAC041-SR-SUS",
     "medicamento": "Catéter doble lumen",
     "forma": "Sobre",
-    "concentracion": "Calibre 12 FR 2",
+    "concentracion": "Calibre 12 FR · 20 cm",
     "cantidad": 15,
     "observacion": "",
     "baja_rotacion": false
@@ -2242,7 +2242,7 @@
     "codigo": "DAC043-SR-SUS",
     "medicamento": "Catéter doble lumen para hemodiálisis",
     "forma": "Sobre",
-    "concentracion": "Doble lumen 12",
+    "concentracion": "Calibre 12 FR · 15 cm",
     "cantidad": 209,
     "observacion": "",
     "baja_rotacion": false
