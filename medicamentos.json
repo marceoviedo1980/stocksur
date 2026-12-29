@@ -2884,7 +2884,7 @@
     "medicamento": "Solución de glucosa",
     "forma": "Solución parenteral de gran volumen",
     "concentracion": "50% (500 ml)",
-    "cantidad": 15,
+    "cantidad": 47,
     "observacion": "",
     "baja_rotacion": false
   },
@@ -2895,16 +2895,6 @@
     "forma": "Solución parenteral de gran volumen",
     "concentracion": "5% (500 ml)",
     "cantidad": 28,
-    "observacion": "",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "renal",
-    "codigo": "B0519-SUS",
-    "medicamento": "Solución de glucosa",
-    "forma": "Solución parenteral de gran volumen",
-    "concentracion": "50% (500 ml)",
-    "cantidad": 32,
     "observacion": "",
     "baja_rotacion": false
   },
