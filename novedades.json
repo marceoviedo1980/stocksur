@@ -16,13 +16,6 @@
   {
     "fecha": "2026-12-29",
     "tipo": "ingreso",
-    "codigo": "B0519-SUS",
-    "nombre": "Solución de glucosa 50% (500 ml) Solución parenteral de gran volumen",
-    "programa": "renal"
-  },
-  {
-    "fecha": "2026-12-29",
-    "tipo": "ingreso",
     "codigo": "NC-J0144",
     "nombre": "Doxiciclina 100 mg Cápsula o Comprimido",
     "programa": "renal"
