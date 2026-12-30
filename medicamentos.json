@@ -481,16 +481,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "C0705-SUS",
-    "medicamento": "Carvedilol",
-    "forma": "Comprimido",
-    "concentracion": "12,5 mg",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "DAC065-SUS",
     "medicamento": "Catéter venoso periférico (N°18)",
     "forma": "Sobre estéril",

@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-30",
+    "tipo": "sinstock",
+    "codigo": "C0705-SUS",
+    "nombre": "Carvedilol 12,5 mg Comprimido",
+    "programa": "sus"
+  },
+  {
     "fecha": "2026-12-29",
     "tipo": "sinstock",
     "codigo": "L0118-LCC-SUS",
