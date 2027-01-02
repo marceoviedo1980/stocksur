@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2027-01-02",
+    "tipo": "sinstock",
+    "codigo": "DL205-SUS",
+    "nombre": "Frascos de plástico de 100 ml -ORINA Pieza Con tapa rosca",
+    "programa": "sus"
+  },
+  {
     "fecha": "2026-12-30",
     "tipo": "sinstock",
     "codigo": "C0705-SUS",

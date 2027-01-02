@@ -965,16 +965,6 @@
   },
   {
     "programa": "sus",
-    "codigo": "DL205-SUS",
-    "medicamento": "Frascos de plástico de 100 ml -ORINA",
-    "forma": "Con tapa rosca",
-    "concentracion": "Pieza",
-    "cantidad": null,
-    "observacion": "SIN RESTRICCION",
-    "baja_rotacion": false
-  },
-  {
-    "programa": "sus",
     "codigo": "C0304-SUS",
     "medicamento": "Furosemida",
     "forma": "Comprimido ranurado",
