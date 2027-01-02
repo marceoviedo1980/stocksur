@@ -1,8 +1,8 @@
-const CACHE = 'elaltosur-v73';
+const CACHE = 'elaltosur-v74';
 const FILES = ['./index.html', './medicamentos.json', './novedades.json', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(url => new Request(url, { cache: 'reload' })))));
   self.skipWaiting();
 });
 
